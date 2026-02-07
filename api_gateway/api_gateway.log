@@ -7816,3 +7816,16 @@
 2025-03-18 13:29:26,010 - mcp.server.lowlevel.server - INFO - Processing request of type ListPromptsRequest
 2025-03-18 13:29:31,006 - mcp.server.lowlevel.server - INFO - Processing request of type ListResourcesRequest
 2025-03-18 13:29:31,009 - mcp.server.lowlevel.server - INFO - Processing request of type ListPromptsRequest
+2026-02-07 00:43:26,825 - api_gateway - INFO - Starting ConnectWise API Gateway MCP Server...
+2026-02-07 00:43:26,825 - api_gateway - INFO - ConnectWise API Configuration:
+2026-02-07 00:43:26,825 - api_gateway - INFO - API_URL: None
+2026-02-07 00:43:26,825 - api_gateway - INFO - COMPANY_ID: None
+2026-02-07 00:43:26,825 - api_gateway - INFO - PUBLIC_KEY: None
+2026-02-07 00:43:26,825 - api_gateway - INFO - PRIVATE_KEY: Missing
+2026-02-07 00:43:26,825 - api_gateway - INFO - AUTH_PREFIX: 
+2026-02-07 00:43:26,825 - api_gateway - ERROR - ConnectWise API configuration incomplete. Please check environment variables.
+2026-02-07 00:43:26,827 - api_gateway - INFO - Connected to API database.
+2026-02-07 00:43:26,827 - api_gateway.fast_memory - INFO - Connected to Fast Memory DB at /app/auto-mcp-upload/data/3849/api_gateway/fast_memory_api.db
+2026-02-07 00:43:26,828 - api_gateway.fast_memory - INFO - Fast Memory DB initialized
+2026-02-07 00:43:26,828 - api_gateway - INFO - Connected to Fast Memory database.
+2026-02-07 00:43:27,159 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
